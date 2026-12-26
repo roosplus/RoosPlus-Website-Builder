@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "roosplus-website-builder",
+  "displayName": "RoosPlus Website Builder",
+  "version": "0.2.4",
+  "description": "Turn a business idea into a private RoosPlus website draft, review it with Alex and request changes before launch.",
+  "author": {
+    "name": "RoosPlus"
+  },
+  "homepage": "https://roosplus.net/website-builder",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://roosplus.net/website-builder/privacy",
+  "keywords": [
+    "website",
+    "storefront",
+    "restaurant",
+    "services",
+    "RoosPlus"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "RoosPlus Website Builder",
+        "shortDescription": "Create your website with Alex",
+        "longDescription": "Describe your business to start a private RoosPlus draft from your conversation. Open the draft in Alex to review your details, request a design and refine it. Some business types support previews only. Eligible owners finish registration, verification and publication on RoosPlus.",
+        "developerName": "RoosPlus",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Start a private website for my Toronto pizza shop. Help me check the menu before I publish.",
+          "Show me a private preview for a photography studio and how customers could request a quote.",
+          "Open my current RoosPlus draft so I can review the design in Alex."
+        ],
+        "websiteURL": "https://roosplus.net/website-builder",
+        "supportURL": "https://roosplus.net/website-builder/support",
+        "privacyPolicyURL": "https://roosplus.net/website-builder/privacy",
+        "termsOfServiceURL": "https://roosplus.net/website-builder/terms",
+        "logo": "./assets/roosplus.png",
+        "composerIcon": "./assets/roosplus.png",
+        "brandColor": "#1B3452"
+      }
+    }
+  }
+}

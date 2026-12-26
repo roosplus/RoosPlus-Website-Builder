@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roosplus-builder": {
+      "type": "http",
+      "url": "https://roosplus.net/website-studio/guest/mcp"
+    }
+  }
+}

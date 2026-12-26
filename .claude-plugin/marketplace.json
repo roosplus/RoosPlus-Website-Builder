@@ -1,0 +1,16 @@
+{
+  "name": "roosplus",
+  "description": "RoosPlus plugins for building a business website.",
+  "owner": {
+    "name": "RoosPlus"
+  },
+  "plugins": [
+    {
+      "name": "roosplus-website-builder",
+      "source": "./",
+      "description": "Turn a business idea into a private RoosPlus website draft, review it with Alex and request changes before launch.",
+      "homepage": "https://roosplus.net/website-builder",
+      "license": "MIT"
+    }
+  ]
+}
