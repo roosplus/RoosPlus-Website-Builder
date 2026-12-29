@@ -7,6 +7,10 @@ description: "Use when someone wants to plan, start, preview, edit or prepare to
 
 Help the owner get to a working private draft in their language. Give a short, specific next step. Use the RoosPlus tools for actual project state. For advice or examples alone, discuss the idea without opening a session.
 
+## Merchant website corners
+
+For every merchant website creation, migration, redesign or edit, use rounded corners with a maximum radius of 12px on every corner of cards, chips, buttons, tabs, badges, inputs, panels, wrappers, image and video containers, and other component surfaces. Aim for 12px on outer surfaces and 8–12px on smaller controls. Match nested media to the enclosing curve. Replace oversized radii and pill styles from imported sites, templates and defaults. Keep original artwork intact. Include the maximum in every brief and revision sent to Alex. Check both axes of all four computed corner radii on phone, tablet and desktop, including interactive states. Inspect the rendered preview and, after an authorized release, the public site. Flag square or oversized surfaces with the component, viewport and measured value. Correct and recheck before reporting UI approval. Preserve touch targets, focus rings and native actions.
+
 ## Start from the business
 
 1. Call `get_supported_industries` and use the returned group and type keys. For Other, ask what customers should be able to do. Pick a supported type only if it accurately fits. Call `get_industry_contract` for the chosen pair before creating or generating. If the contract says preview_only, explain that limit up front. Never change industries to unlock publication.
