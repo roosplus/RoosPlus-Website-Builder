@@ -9,6 +9,9 @@
       "name": "roosplus-website-builder",
       "source": "./",
       "description": "Turn a business idea into a private RoosPlus website draft, review it with Alex and request changes before launch.",
+      "author": {
+        "name": "RoosPlus"
+      },
       "homepage": "https://roosplus.net/website-builder",
       "license": "MIT"
     }
