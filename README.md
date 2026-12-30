@@ -18,7 +18,7 @@ No RoosPlus account or API key is needed to start a draft. Registration, email v
 
 - Some business types support private previews only. The assistant checks the current rules for your type before building.
 - Restaurants, pizza shops, cafés, bakeries and bars can start from a ready-made design. It needs no AI processing.
-- An AI design is generated only after you give permission for private AI processing. It can take several minutes.
+- An AI design is generated only after you give permission for private AI processing. It can take several minutes and does not create AI pictures. You can add your own photos on RoosPlus.
 - Private preview links work once and expire after ten minutes. Guest access and drafts also expire; see the privacy notice.
 - After email verification, a new website is saved privately. An eligible owner starts the free website trial by publishing from Website Setup.
 - A draft does not activate orders, payments or appointments.
