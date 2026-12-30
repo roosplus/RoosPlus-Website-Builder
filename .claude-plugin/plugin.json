@@ -2,14 +2,18 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "roosplus-website-builder",
   "displayName": "RoosPlus Website Builder",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Turn a business idea into a private RoosPlus website draft, review it with Alex and request changes before launch.",
   "author": {
     "name": "RoosPlus"
   },
   "homepage": "https://roosplus.net/website-builder",
   "license": "MIT",
+  "icon": "./assets/roosplus.png",
+  "documentationUrl": "https://roosplus.net/website-builder/support",
+  "supportUrl": "https://roosplus.net/website-builder/support",
   "privacyPolicyUrl": "https://roosplus.net/website-builder/privacy",
+  "termsOfServiceUrl": "https://roosplus.net/website-builder/terms",
   "keywords": [
     "website",
     "storefront",
