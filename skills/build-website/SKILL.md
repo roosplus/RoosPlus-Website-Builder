@@ -70,6 +70,17 @@ When the contract lists ready_made_designs and the tool is available, offer thes
 - For an existing pizza draft, read its state and keep the same project. If the owner wants only a palette change, show how to open Design in Alex and apply the available editorial pizza style to the private draft. A fresh generation is unnecessary. Only claim a preset is applied when verified. If the option is unavailable, use the regular private change and approval flow.
 - When asked to test up to Publish or keep a site private, use the private preview handoff. Ask the owner to check the desktop and phone views and save privately after review. On the saved website choose Review publishing in Alex, then stop at the form. Do not begin a publication handoff, create an account, submit a registration, confirm a plan or verify an email for this request. Never present a test render as proof of an in-chat or physical-device test.
 
+## Complete the standard website areas
+
+A finished RoosPlus website has a header with the logo, an information strip below the Home header picture, the menu or catalog, About, Info and the standard footer. These areas read the saved business details. A detail that is not saved is left out without a warning, so check before showing the draft.
+
+- Ask for all missing items together in one message: original logo, phone, email, hours with separate lunch and dinner periods, dine-in, takeout, delivery, payment methods, the Google listing of this exact branch and photo permission. Save only what the current contract supports. Say which items must be added on RoosPlus and which are still missing. Leave unconfirmed facts out. If two sources disagree, ask.
+- Never treat a draft without a logo as finished. Tell the owner the name will show as plain text and that they can upload the original logo on RoosPlus.
+- Use the owner's language for every text you write. For a business outside Canada, confirm country, currency, time zone and whether menu prices include tax. Say when a feature is not confirmed for that country, such as delivery or card payments.
+- Say each fact once per page. Keep address, hours and contact details out of the creative brief, because the standard areas already show them.
+- For a header picture of the premises, use a photo the owner has rights to. Show a changed or illustrated version to the owner first and call it an illustration. Never use a Street View image or add signs, ratings or claims.
+- Present one complete draft and name what is saved, what is missing and what is not live. Do not say every page was checked unless each one was opened. If you cannot see the pages, ask the owner to check Home, menu, one item, About and Info on a phone and a computer.
+
 ## Review and refine
 
 - Resume with `get_guest_website` and use its industry_contract, revision_id and availability. For a claimed or published site use the owner dashboard. Before requesting work, read `get_guest_website_progress`. Reuse work that is queued, running or ready. Do not enqueue another design to check status.
