@@ -75,6 +75,8 @@ When the contract lists ready_made_designs and the tool is available, offer thes
 A finished RoosPlus website has a header with the logo, an information strip below the Home header picture, the menu or catalog, About, Info and the standard footer. These areas read the saved business details. A detail that is not saved is left out without a warning, so check before showing the draft.
 
 - Ask for all missing items together in one message: original logo, phone, email, hours with separate lunch and dinner periods, dine-in, takeout, delivery, payment methods, the Google listing of this exact branch and photo permission. Save only what the current contract supports. Say which items must be added on RoosPlus and which are still missing. Leave unconfirmed facts out. If two sources disagree, ask.
+- When the draft returns chat_intake.website_notes, tell the owner each note in plain words before offering to publish. The notes do not block publishing. If the field is absent, make the same check yourself.
+- A signed-in owner who already has an unpublished business can choose it on the RoosPlus publish page when the page offers it. Never promise this for a business that is live or already has a website or menu.
 - Never treat a draft without a logo as finished. Tell the owner the name will show as plain text and that they can upload the original logo on RoosPlus.
 - Use the owner's language for every text you write. For a business outside Canada, confirm country, currency, time zone and whether menu prices include tax. Say when a feature is not confirmed for that country, such as delivery or card payments.
 - Say each fact once per page. Keep address, hours and contact details out of the creative brief, because the standard areas already show them.
