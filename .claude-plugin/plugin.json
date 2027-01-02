@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "roosplus-website-builder",
   "displayName": "RoosPlus Website Builder",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "Turn a business idea into a private RoosPlus website draft, review it with Alex and request changes before launch.",
   "author": {
     "name": "RoosPlus"
